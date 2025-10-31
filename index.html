@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./prog.js"defer></script>
+    <title>calcular valor futuro</title>
+</head>
+<body>
+    <header>
+        <nav>
+        <a href="./index.html">valor futuro.</a>
+        <a href="./index2.html">depositos regulares.</a>
+        <a href="./index3.html">financiamento com prestaçães fixas.</a><br>
+        </nav>
+            </header>
+    <h1>calcule aqui</h1>
+    <br>
+    <hr>
+    <label for="numeroPeriodos">número de meses</label><br>
+    <input type="text"  id="numeroPeriodos"><br>
+    <hr>
+    <label for="valorPresente">valor aplicado</label><br>
+    <input type="text"  id="valorPresente"><br>
+    <hr>
+    <label for="taxaJuros">taxa mensal</label><br>
+    <input type="text"  id="taxaJuros"><br>
+    <hr>
+    <div id="resposta"></div>
+    <button onclick="principal()">calcular</button>
+</body>
+</html>
